@@ -9,7 +9,7 @@
          :git/sha "22350c4d047b05359a16b756b20f38ecb391a63b"}
         io.github.jolt-lang/db
         {:git/url "https://github.com/jolt-lang/db.git"
-         :git/sha "ed872fabd76746c3a891e96665c874bf03f369d1"}}
+         :git/sha "8a8041b5f8f2c1f15bc93b96ed882cf47eb6acb0"}}
 
  :aliases {:test {:extra-paths ["test"]
                   :main-opts ["-m" "duratom.test-runner"]}}
